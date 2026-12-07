@@ -27,6 +27,8 @@ dw8250_idle_exit(), and leave IER alone if DLAB cannot be closed.
 With this change the same ports read LCR 0x13 and IER 0x05, and receive.
 
 Fixes: a7b9ce39fbe4 ("serial: 8250_dw: Ensure BUSY is deasserted")
+Assisted-by: Cursor:claude-opus-5.5
+Assisted-by: Cursor:grok-4.7
 Signed-off-by: Daniel Steinhauf <daniel@steinhauf.eu>
 ---
 diff --git a/drivers/tty/serial/8250/8250_dw.c b/drivers/tty/serial/8250/8250_dw.c
