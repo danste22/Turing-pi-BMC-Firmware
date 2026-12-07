@@ -38,4 +38,5 @@ tp2/tpi-smi-mux/0002-i2c-add-turing-i2c-smi-arbiter-for-shared-TWI-SMI-pi.patch
 tp2/tpi-smi-mux/0003-net-dsa-realtek-smi-bracket-SMI-ops-with-shared-bus-.patch
 tp2/tpi-smi-mux/0004-net-dsa-realtek-smi-use-a-mutex-for-the-SMI-command-.patch
 tp2/rockusb/0001-usb-storage-add-rockusb-driver.patch
-tp2/uart/0001-serial-8250_dw-close-the-divisor-latch-before-IER.patch
+tp2/uart/0001-serial-8250_dw-retry-ignored-LCR-writes-and-keep-IER.patch
+tp2/uart/0002-serial-8250_dw-wait-for-BUSY-at-the-rate-the-line-ru.patch
